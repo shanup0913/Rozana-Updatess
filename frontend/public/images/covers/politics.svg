@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B0D0C"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="630" fill="url(#bg)"/>
+  <rect width="1120" height="630" fill="url(#dots)"/>
+  <rect x="0" y="0" width="14" height="630" fill="#B91C1C"/>
+  <g opacity="0.28" fill="#FFFFFF">
+        <rect x="680" y="180" width="28" height="280" rx="2"/>
+        <rect x="740" y="180" width="28" height="280" rx="2"/>
+        <rect x="800" y="180" width="28" height="280" rx="2"/>
+        <rect x="860" y="180" width="28" height="280" rx="2"/>
+        <polygon points="650,170 784,95 918,170" fill="#B91C1C"/>
+        <rect x="655" y="465" width="260" height="18"/>
+      </g>
+  <g transform="translate(88, 185)">
+    <rect x="0" y="0" width="14" height="14" fill="#B91C1C"/>
+    <text x="26" y="13" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#CBD5E1">PARLIAMENT &amp; POLITICS</text>
+    <text x="0" y="96" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#FFFFFF">Rozana <tspan fill="#B91C1C">Update</tspan></text>
+    <text x="0" y="142" font-family="Inter, Arial, sans-serif" font-size="22" fill="#94A3B8">Har Din Ki Khabar, Sabse Pehle.</text>
+    <rect x="0" y="182" width="140" height="4" fill="#B91C1C"/>
+  </g>
+</svg>

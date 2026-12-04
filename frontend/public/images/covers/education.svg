@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 630" width="1120" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" opacity="0.08"/>
+    </pattern>
+  </defs>
+  <rect width="1120" height="630" fill="url(#bg)"/>
+  <rect width="1120" height="630" fill="url(#dots)"/>
+  <rect x="0" y="0" width="14" height="630" fill="#0284C7"/>
+  <g opacity="0.32">
+        <circle cx="840" cy="270" r="145" fill="none" stroke="#0284C7" stroke-width="4"/>
+        <path d="M620 275 H735 L775 185 L825 360 L875 215 L915 275 H1030" stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+  <g transform="translate(88, 185)">
+    <rect x="0" y="0" width="14" height="14" fill="#0284C7"/>
+    <text x="26" y="13" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#CBD5E1">EDUCATION &amp; UNIVERSITIES</text>
+    <text x="0" y="96" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#FFFFFF">Rozana <tspan fill="#0284C7">Update</tspan></text>
+    <text x="0" y="142" font-family="Inter, Arial, sans-serif" font-size="22" fill="#94A3B8">Har Din Ki Khabar, Sabse Pehle.</text>
+    <rect x="0" y="182" width="140" height="4" fill="#0284C7"/>
+  </g>
+</svg>
