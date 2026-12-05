@@ -120,7 +120,7 @@ export default function AdminArticlesPage() {
   return (
     <div className="space-y-6">
       <Helmet>
-        <title>Manage News & Languages | Rozana Update Admin</title>
+        <title>Manage News &amp; Languages | ROZANA UPDATES Admin</title>
       </Helmet>
 
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">

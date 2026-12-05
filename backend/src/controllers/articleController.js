@@ -205,11 +205,26 @@ async function listPublicArticles(req, res, next) {
 
     const filter = { status: 'published' };
 
+    const SECTION_SLUG_GROUPS = {
+      national: ['national', 'india', 'politics', 'education', 'business', 'bihar', 'government-jobs', 'breaking-news'],
+      international: ['international', 'world'],
+      tech: ['tech', 'technology-ai', 'science'],
+      sports: ['sports'],
+    };
+
     if (category && category !== 'all' && category !== 'home') {
-      if (category === 'breaking-news') {
+      const normalizedCat = String(category).toLowerCase();
+      if (normalizedCat === 'breaking-news') {
         filter.isBreaking = true;
+      } else if (SECTION_SLUG_GROUPS[normalizedCat]) {
+        const groupCats = await Category.find({
+          slug: { $in: SECTION_SLUG_GROUPS[normalizedCat] },
+        })
+          .select('_id')
+          .lean();
+        filter.category = { $in: groupCats.map((c) => c._id) };
       } else {
-        const catDoc = await Category.findOne({ slug: String(category).toLowerCase() }).lean();
+        const catDoc = await Category.findOne({ slug: normalizedCat }).lean();
         if (!catDoc) {
           return res.json({
             success: true,

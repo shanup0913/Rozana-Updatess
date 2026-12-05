@@ -252,3 +252,55 @@ test('8. Analytics, AI/Translation unconfigured handling, and Article Delete wor
     .set('Authorization', `Bearer ${adminToken}`);
   assert.equal(delRes.status, 200);
 });
+
+test('9. National/International/Tech/Sports sections, Services & Requests, and Tools AI status work', async () => {
+  for (const sec of ['national', 'international', 'tech', 'sports']) {
+    const res = await request(app).get(`/api/articles?category=${sec}`);
+    assert.equal(res.status, 200);
+    assert.ok(res.body.articles.length > 0, `Expected articles in ${sec}`);
+  }
+
+  const svcList = await request(app).get('/api/services');
+  assert.equal(svcList.status, 200);
+  assert.equal(svcList.body.services.length, 4);
+
+  const aiGuideSvc = await request(app).get('/api/services/proper-use-of-ai-tools');
+  assert.equal(aiGuideSvc.status, 200);
+  assert.ok(aiGuideSvc.body.service.guides.length >= 4);
+
+  // Submit a client Service Request to MongoDB
+  const reqSubmit = await request(app).post('/api/services/requests').send({
+    name: 'Neha Verma',
+    email: 'neha@example.com',
+    phone: '+91 9876543210',
+    serviceSlug: 'graphic-design',
+    subService: 'YouTube thumbnails',
+    projectDetails: 'Need 5 high-contrast YouTube thumbnails for our education channel.',
+  });
+  assert.equal(reqSubmit.status, 201);
+  const reqId = reqSubmit.body.request.id;
+
+  // Admin lists and updates request status
+  const adminReqs = await request(app)
+    .get('/api/admin/service-requests')
+    .set('Authorization', `Bearer ${adminToken}`);
+  assert.equal(adminReqs.status, 200);
+  assert.ok(adminReqs.body.requests.some((r) => r._id === reqId));
+
+  const patchReq = await request(app)
+    .patch(`/api/admin/service-requests/${reqId}`)
+    .set('Authorization', `Bearer ${adminToken}`)
+    .send({ status: 'contacted' });
+  assert.equal(patchReq.status, 200);
+  assert.equal(patchReq.body.request.status, 'contacted');
+
+  // Public Tools AI status & honest 503 when unconfigured
+  const toolsStatus = await request(app).get('/api/tools/ai-status');
+  assert.equal(toolsStatus.status, 200);
+  assert.equal(toolsStatus.body.configured, false);
+
+  const aiToolAttempt = await request(app)
+    .post('/api/tools/ai-run')
+    .send({ tool: 'blog-title-generator', input: 'Digital India AI initiatives' });
+  assert.equal(aiToolAttempt.status, 503);
+});

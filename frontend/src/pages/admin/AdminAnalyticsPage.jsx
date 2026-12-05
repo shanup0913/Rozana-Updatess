@@ -91,7 +91,7 @@ export default function AdminAnalyticsPage() {
   return (
     <div className="space-y-8">
       <Helmet>
-        <title>Analytics Dashboard | Rozana Update Admin</title>
+        <title>Analytics Dashboard | ROZANA UPDATES Admin</title>
       </Helmet>
 
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">

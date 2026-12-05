@@ -1,9 +1,9 @@
-# Rozana Update — All India Multilingual Digital News Portal
+# ROZANA UPDATES — All India Multilingual Digital News Portal
 
-**Tagline:** *Har Din Ki Khabar, Sabse Pehle.*
+**Tagline:** *Get Update, Before the date!*
 **Official Domain:** [https://rozanaupdate.com](https://rozanaupdate.com)
 
-Rozana Update is an open-access, full-stack multilingual Indian digital news portal built with **React**, **Tailwind CSS**, **i18next**, **Node.js**, **Express.js**, and **MongoDB**.
+ROZANA UPDATES is an open-access, full-stack multilingual Indian digital news portal and citizen utility platform (including **Image Resizer**, **PDF Generator**, and **PDF Resizer**) built with **React**, **Tailwind CSS**, **i18next**, **Node.js**, **Express.js**, and **MongoDB**.
 
 ---
 

@@ -29,7 +29,7 @@ export default function LanguageSelector({ compact = false }) {
             value={lang.code}
             className="bg-white dark:bg-slate-900 text-slate-900 dark:text-white"
           >
-            {compact ? lang.nativeName : `${lang.nativeName} (${lang.name})`}
+            {compact ? lang.short : `${lang.nativeName} (${lang.name})`}
           </option>
         ))}
       </select>

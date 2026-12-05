@@ -409,7 +409,7 @@ export default function AdminArticleEditorPage() {
   return (
     <div className="space-y-6">
       <Helmet>
-        <title>{isEditing ? 'Edit Multilingual Article' : 'Publish Multilingual News'} | Rozana Update Admin</title>
+        <title>{isEditing ? 'Edit Multilingual Article' : 'Publish Multilingual News'} | ROZANA UPDATES Admin</title>
       </Helmet>
 
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">

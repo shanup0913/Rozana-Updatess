@@ -1,7 +1,27 @@
 {
   "brand": {
-    "name": "রোজানা আপডেট",
-    "tagline": "প্রতিদিনের খবর, সবার আগে।"
+    "name": "ROZANA UPDATES",
+    "tagline": "Get Update, Before the date!"
+  },
+  "nav6": {
+    "national": "জাতীয়",
+    "international": "আন্তর্জাতিক",
+    "tech": "টেক",
+    "sports": "খেলাধুলা",
+    "services": "সেবা",
+    "tools": "টুলস"
+  },
+  "services": {
+    "menu": "সেবা",
+    "title": "ডিজিটাল সেবা ও ডকুমেন্ট টুলস",
+    "subtitle": "সরকারি ফর্ম ও পরীক্ষার আপলোডের জন্য দ্রুত ও নিরাপদ টুলস — লগইন প্রয়োজন নেই।",
+    "imageResizer": "ইমেজ রিসাইজার",
+    "imageResizerDesc": "ছবি ও স্বাক্ষর নির্দিষ্ট পিক্সেল এবং KB সাইজে পরিবর্তন করুন।",
+    "pdfGenerator": "PDF জেনারেটর",
+    "pdfGeneratorDesc": "একাধিক ছবি বা টেক্সট থেকে সহজেই PDF তৈরি করুন।",
+    "pdfResizer": "PDF রিসাইজার",
+    "pdfResizerDesc": "পোর্টালে আপলোডের জন্য বড় PDF ফাইলের আকার কমান।",
+    "openTool": "টুল খুলুন"
   },
   "nav": {
     "edition": "সর্বভারতীয় সংস্করণ • নয়াদিল্লি • পাটনা • মুম্বাই • বেঙ্গালুরু",

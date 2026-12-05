@@ -65,7 +65,7 @@ export default function AdminCategoriesPage() {
   return (
     <div className="space-y-8">
       <Helmet>
-        <title>Categories &amp; Subscribers | Rozana Update Admin</title>
+        <title>Categories &amp; Subscribers | ROZANA UPDATES Admin</title>
       </Helmet>
 
       <div>

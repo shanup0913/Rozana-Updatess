@@ -73,7 +73,7 @@ export default function LiveNewsWire({ limit = 6, compact = false }) {
             Third-Party Syndicated Headlines
           </h3>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Separate from Rozana Update original reporting. Headlines link directly to their original publishers.
+            Separate from ROZANA UPDATES original reporting. Headlines link directly to their original publishers.
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export default function LiveNewsWire({ limit = 6, compact = false }) {
               Live External News API Key Not Configured
             </p>
             <p className="mt-1 text-xs text-amber-800 dark:text-amber-300/90 leading-relaxed">
-              {state.message} Rozana Update never fabricates or disguises sample data as live third-party news.
+              {state.message} ROZANA UPDATES never fabricates or disguises sample data as live third-party news.
             </p>
           </div>
         </div>

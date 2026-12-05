@@ -62,7 +62,7 @@ export default function CategoryPage() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden bg-white dark:bg-[#0B0F19]">
       <Helmet>
-        <title>{titleLabel} | Rozana Update</title>
+        <title>{titleLabel} | ROZANA UPDATES</title>
         <meta
           name="description"
           content={

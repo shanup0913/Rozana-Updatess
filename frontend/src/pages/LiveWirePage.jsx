@@ -9,7 +9,7 @@ export default function LiveWirePage() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden bg-white dark:bg-[#0B0F19]">
       <Helmet>
-        <title>{t('nav.liveWire')} | Rozana Update</title>
+        <title>{t('nav.liveWire')} | ROZANA UPDATES</title>
       </Helmet>
 
       <Navbar />

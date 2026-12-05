@@ -20,8 +20,8 @@
   <g transform="translate(88, 185)">
     <rect x="0" y="0" width="14" height="14" fill="#2563EB"/>
     <text x="26" y="13" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#CBD5E1">WORLD DISPATCH</text>
-    <text x="0" y="96" font-family="Georgia, serif" font-size="60" font-weight="700" fill="#FFFFFF">Rozana <tspan fill="#2563EB">Update</tspan></text>
-    <text x="0" y="142" font-family="Inter, Arial, sans-serif" font-size="22" fill="#94A3B8">Har Din Ki Khabar, Sabse Pehle.</text>
+    <text x="0" y="96" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#FFFFFF">ROZANA <tspan fill="#2563EB">UPDATES</tspan></text>
+    <text x="0" y="142" font-family="Inter, Arial, sans-serif" font-size="22" fill="#94A3B8">Get Update, Before the date!</text>
     <rect x="0" y="182" width="140" height="4" fill="#2563EB"/>
   </g>
 </svg>

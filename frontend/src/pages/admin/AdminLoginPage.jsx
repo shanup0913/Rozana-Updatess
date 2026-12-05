@@ -35,7 +35,7 @@ export default function AdminLoginPage() {
   return (
     <div className="min-h-screen flex flex-col justify-center bg-slate-950 text-slate-100 px-4 py-12">
       <Helmet>
-        <title>Admin Editorial Login | Rozana Update</title>
+        <title>Admin Editorial Login | ROZANA UPDATES</title>
       </Helmet>
 
       <div className="mx-auto w-full max-w-md">
@@ -47,7 +47,7 @@ export default function AdminLoginPage() {
             <ShieldCheck className="h-4 w-4" /> Authorized Admin Access Only
           </div>
           <h1 className="mt-2 font-serif text-3xl font-black text-white">
-            Rozana Update Admin Login
+            ROZANA UPDATES Admin Login
           </h1>
           <p className="mt-1 text-sm text-slate-400">
             Manage multilingual stories, schedule editions, upload media, and view analytics.

@@ -52,7 +52,7 @@ export default function AdminCommentsPage() {
   return (
     <div className="space-y-6">
       <Helmet>
-        <title>Comment Moderation | Rozana Update Admin</title>
+        <title>Comment Moderation | ROZANA UPDATES Admin</title>
       </Helmet>
 
       <div>

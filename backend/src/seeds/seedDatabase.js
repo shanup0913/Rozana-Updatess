@@ -5,7 +5,172 @@ const Category = require('../models/Category');
 const AdminAccount = require('../models/AdminAccount');
 const NewsArticle = require('../models/NewsArticle');
 const ArticleAnalytics = require('../models/ArticleAnalytics');
+const ServiceCatalog = require('../models/ServiceCatalog');
 const { getIstDateString } = require('../utils/dateUtils');
+
+const DEFAULT_SERVICES = [
+  {
+    slug: 'graphic-design',
+    title: 'Graphic Design',
+    shortDescription:
+      'High-impact social media posters, Instagram posts & stories, business banners, YouTube thumbnails, logos, and advertisement creatives.',
+    fullOverview:
+      'Our creative design desk crafts crisp, brand-consistent visuals tailored for digital newsrooms, educators, startups, and local businesses across India.',
+    iconName: 'Palette',
+    accentColor: '#C8102E',
+    offerings: [
+      'Social media poster design',
+      'Instagram posts and stories',
+      'Business banners',
+      'Promotional posters',
+      'YouTube thumbnails',
+      'Logo and branding design',
+      'Advertisement creatives',
+    ],
+    deliverables: [
+      'Print-ready & web-optimized PNG / JPG / PDF files',
+      'Editable source files (Figma / PSD / Canva link on request)',
+      'Platform-sized exports (1080×1080, 1080×1920, 1280×720)',
+      'Up to 2 revision rounds included',
+    ],
+    turnaround: '24–48 Hours',
+    order: 1,
+    isActive: true,
+  },
+  {
+    slug: 'script-writing',
+    title: 'Script Writing',
+    shortDescription:
+      'Audience-hooked YouTube scripts, Instagram Reel scripts, short-video scripts, ad copy, news presentation scripts, and brand storytelling.',
+    fullOverview:
+      'Structured, research-backed scripts written in clear English or Hindi so creators, news anchors, and businesses keep viewers engaged from the first 3 seconds.',
+    iconName: 'FileText',
+    accentColor: '#4338CA',
+    offerings: [
+      'YouTube scripts',
+      'Instagram Reel scripts',
+      'Short-video scripts',
+      'Advertisement scripts',
+      'News presentation scripts',
+      'Storytelling scripts',
+      'Promotional content writing',
+    ],
+    deliverables: [
+      'Hook + Body + Call-to-Action structured script',
+      'Visual B-roll and on-screen text cues',
+      'Estimated spoken duration & pacing notes',
+      'Fact-checked references for informational videos',
+    ],
+    turnaround: '24–48 Hours',
+    order: 2,
+    isActive: true,
+  },
+  {
+    slug: 'proper-use-of-ai-tools',
+    title: 'Proper Use of AI Tools',
+    shortDescription:
+      'Practical tutorials, prompt engineering frameworks, and ethical AI workflows for students, businesses, creators, and daily productivity.',
+    fullOverview:
+      'Learn how to use modern AI assistants responsibly and productively without hallucinations, plagiarism, or wasted time. Explore our step-by-step guides below or request a tailored 1-on-1 training session.',
+    iconName: 'Sparkles',
+    accentColor: '#047857',
+    offerings: [
+      'AI tool tutorials',
+      'Prompt engineering',
+      'How to write effective prompts',
+      'AI for students',
+      'AI for businesses',
+      'AI for content creators',
+      'AI for productivity',
+      'Responsible and ethical AI usage',
+      'Step-by-step AI tool guides',
+    ],
+    deliverables: [
+      'Custom prompt playbook tailored to your workflow',
+      'Fact-checking & verification checklist',
+      'Live workshop / team onboarding session (optional)',
+      'Safe data-privacy guidelines for AI usage',
+    ],
+    turnaround: 'Same-day guides + Custom workshops in 2–3 days',
+    guides: [
+      {
+        title: 'Prompt Engineering: The R.C.T.F. Formula',
+        summary: 'How to write effective prompts that produce accurate, structured outputs on the first try.',
+        steps: [
+          'Role: Assign a specific expert role (e.g., "Act as a senior Indian copy editor").',
+          'Context: Provide verified background facts, audience, and constraints.',
+          'Task: State the exact action ("Summarize in 4 bullet points" or "Draft a 60-second Reel hook").',
+          'Format: Specify output structure (table, JSON, Hindi Devanagari, word limit).',
+        ],
+        examplePrompt:
+          'Act as a concise educator. Explain India\'s Digital Public Infrastructure in 5 simple bullet points for Class 12 students, using verified public facts only.',
+      },
+      {
+        title: 'AI for Students & Competitive Exam Aspirants',
+        summary: 'Use AI as a study coach for UPSC, BPSC, SSC, and university courses without relying on unverified answers.',
+        steps: [
+          'Paste your syllabus topic or textbook paragraph and ask for practice MCQs.',
+          'Ask AI to quiz you interactively one question at a time.',
+          'Always cross-verify dates, constitutional articles, and statistics against official sources (PIB, NCERT).',
+        ],
+        examplePrompt:
+          'Create 5 conceptual practice questions from the notes below and wait for my answers before showing explanations.',
+      },
+      {
+        title: 'AI for Businesses & Content Creators',
+        summary: 'Accelerate content calendars, customer support templates, and video outlines while keeping your authentic voice.',
+        steps: [
+          'Feed 2 examples of your brand tone before asking for captions or email drafts.',
+          'Use AI to brainstorm 10 angles, then select and fact-check the strongest 2.',
+          'Never paste confidential customer passwords, Aadhaar numbers, or financial credentials into public AI tools.',
+        ],
+        examplePrompt:
+          'Based on our product launch details below, suggest 5 Instagram Reel hooks under 12 words in a friendly, trustworthy tone.',
+      },
+      {
+        title: 'Responsible & Ethical AI Usage',
+        summary: 'Protect credibility, copyright, and privacy in journalism and creative work.',
+        steps: [
+          'Never publish AI-generated statistics, quotes, or legal claims without primary source verification.',
+          'Disclose synthetic or AI-assisted media clearly to maintain reader trust.',
+          'Respect creator copyright and avoid impersonating real individuals.',
+        ],
+        examplePrompt:
+          'Review this draft and highlight any factual claims or numbers that require primary source citation.',
+      },
+    ],
+    order: 3,
+    isActive: true,
+  },
+  {
+    slug: 'video-editing',
+    title: 'Video Editing',
+    shortDescription:
+      'Polished Instagram Reels, YouTube videos, promotional edits, crisp captions & subtitles, and clean motion graphics.',
+    fullOverview:
+      'Fast, retention-focused video editing designed for creators, educators, news explainers, and businesses looking to grow organically.',
+    iconName: 'Video',
+    accentColor: '#1D4ED8',
+    offerings: [
+      'Instagram Reels editing',
+      'YouTube video editing',
+      'Promotional video editing',
+      'Short-form video editing',
+      'Captions and subtitles',
+      'Basic motion graphics',
+      'Video content creation',
+    ],
+    deliverables: [
+      '1080p / 4K MP4 export in 9:16 (Reels/Shorts) or 16:9 (YouTube)',
+      'Synchronized burned-in captions & clean lower-thirds',
+      'Audio noise cleanup & background score balancing',
+      'B-roll overlays and smooth jump-cut pacing',
+    ],
+    turnaround: '48–72 Hours',
+    order: 4,
+    isActive: true,
+  },
+];
 
 const DEFAULT_CATEGORIES = [
   { name: 'India', slug: 'india', color: '#C8102E', order: 1, description: 'National affairs, governance, infrastructure, and civic developments across India.' },
@@ -369,6 +534,81 @@ function buildStarterArticles(catMap, adminId) {
       views: 1580,
     },
     {
+      title: 'CERT-In Issues Zero-Trust Cybersecurity & Smartphone Passkey Guidelines for Indian Enterprises',
+      slug: 'cert-in-issues-zero-trust-cybersecurity-smartphone-passkey-guidelines',
+      shortDescription:
+        'Updated software security advisories outline phishing-resistant passkeys, encrypted backups, and patch timelines for mobile and cloud teams.',
+      content: `<p>NEW DELHI — National cybersecurity advisories highlighted rapid adoption of hardware-backed passkeys and zero-trust identity controls across Indian banking apps, SaaS startups, and enterprise software platforms.</p>
+<p>Security researchers recommend enabling automated OS updates on smartphones, rotating API credentials, and auditing third-party browser extensions regularly.</p>`,
+      originalLanguage: 'en',
+      featuredImage: {
+        url: '/images/covers/tech.svg',
+        caption: 'Passkey adoption strengthens mobile and enterprise cybersecurity.',
+        alt: 'Cybersecurity and smartphone safety illustration',
+      },
+      category: catMap.get('technology-ai'),
+      authorName: 'Siddharth Kulkarni',
+      createdByAdmin: adminId,
+      originalSource: 'ROZANA UPDATES Tech Desk',
+      tags: ['Cybersecurity', 'Gadgets', 'Smartphones', 'Software', 'Tech Explainers'],
+      status: 'published',
+      isBreaking: false,
+      isFeatured: false,
+      isEditorsPick: false,
+      publishedAt: hoursAgo(6),
+      views: 2290,
+    },
+    {
+      title: 'Indian Hockey & Badminton Squads Impress in International Tournament Warm-Ups',
+      slug: 'indian-hockey-badminton-squads-impress-international-tournament',
+      shortDescription:
+        'Fast penalty-corner conversions in hockey and straight-game badminton wins build momentum ahead of continental qualifiers, alongside ISL football and ATP tennis action.',
+      content: `<p>NEW DELHI — India's national hockey and badminton contingents posted commanding victories in overseas warm-up fixtures, showcasing disciplined midfield pressing and sharp net-play.</p>
+<p>Meanwhile, domestic football fans tracked intense late-match fixtures across club leagues, while Indian doubles tennis pairs advanced cleanly through early tournament rounds.</p>`,
+      originalLanguage: 'en',
+      featuredImage: {
+        url: '/images/covers/sports.svg',
+        caption: 'Multi-sport Indian athletes prepare for major international tournaments.',
+        alt: 'Hockey, badminton, football, and tennis coverage',
+      },
+      category: catMap.get('sports'),
+      authorName: 'Arjun Malhotra',
+      createdByAdmin: adminId,
+      originalSource: 'ROZANA UPDATES Sports Desk',
+      tags: ['Hockey', 'Badminton', 'Football', 'Tennis', 'Tournament Updates', 'Match Reports', 'Sports Analysis'],
+      status: 'published',
+      isBreaking: false,
+      isFeatured: false,
+      isEditorsPick: true,
+      publishedAt: hoursAgo(8),
+      views: 2610,
+    },
+    {
+      title: 'Global Trade Corridors: Asia-Europe Logistics & Maritime Digital Customs Pact Advances',
+      slug: 'global-trade-corridors-asia-europe-logistics-digital-customs-pact',
+      shortDescription:
+        'International affairs ministers review paperless port manifests, cross-border payment links, and resilient manufacturing supply chains.',
+      content: `<p>SINGAPORE — Trade and foreign affairs delegates from 28 nations endorsed interoperable digital customs manifests aimed at cutting container dwell times between South Asia, the Gulf, and European ports.</p>
+<p>Economists project faster customs clearance will benefit electronics, pharmaceuticals, and agricultural exporters amid shifting global economic alignments.</p>`,
+      originalLanguage: 'en',
+      featuredImage: {
+        url: '/images/covers/world.svg',
+        caption: 'Digital customs frameworks streamline international commerce.',
+        alt: 'World economy and international affairs illustration',
+      },
+      category: catMap.get('world'),
+      authorName: 'Rohan Chatterjee',
+      createdByAdmin: adminId,
+      originalSource: 'ROZANA UPDATES International Desk',
+      tags: ['World Politics', 'International Affairs', 'Global Business', 'World Economy', 'International Events'],
+      status: 'published',
+      isBreaking: false,
+      isFeatured: false,
+      isEditorsPick: false,
+      publishedAt: hoursAgo(10),
+      views: 1920,
+    },
+    {
       title: 'Preventive Cardiology Experts Urge Annual Metabolic Screening for Urban Professionals Over 30',
       slug: 'preventive-cardiology-experts-urge-annual-metabolic-screening',
       shortDescription:
@@ -546,6 +786,12 @@ async function seedIfEmpty() {
     }
 
     console.log(`[Seed] Inserted ${created.length} starter Rozana Update articles.`);
+  }
+
+  const serviceCount = await ServiceCatalog.countDocuments();
+  if (serviceCount === 0) {
+    await ServiceCatalog.insertMany(DEFAULT_SERVICES);
+    console.log(`[Seed] Inserted ${DEFAULT_SERVICES.length} Creative & Digital Services.`);
   }
 }
 

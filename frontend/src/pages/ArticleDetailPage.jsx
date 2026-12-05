@@ -172,7 +172,7 @@ export default function ArticleDetailPage() {
         author: [{ '@type': 'Person', name: article.authorName }],
         publisher: {
           '@type': 'Organization',
-          name: 'Rozana Update',
+          name: 'ROZANA UPDATES',
           url: siteUrl,
         },
         mainEntityOfPage: {
@@ -186,10 +186,10 @@ export default function ArticleDetailPage() {
     <div className="min-h-screen flex flex-col overflow-x-hidden bg-white dark:bg-[#0B0F19]">
       {article && (
         <Helmet>
-          <title>{article.seoTitle || article.title} | Rozana Update</title>
+          <title>{article.seoTitle || article.title} | ROZANA UPDATES</title>
           <meta name="description" content={article.seoDescription || article.shortDescription} />
           <link rel="canonical" href={canonicalUrl} />
-          <meta property="og:site_name" content="Rozana Update" />
+          <meta property="og:site_name" content="ROZANA UPDATES" />
           <meta property="og:type" content="article" />
           <meta property="og:title" content={article.seoTitle || article.title} />
           <meta

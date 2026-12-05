@@ -1,7 +1,27 @@
 {
   "brand": {
-    "name": "Rozana Update",
-    "tagline": "Har Din Ki Khabar, Sabse Pehle."
+    "name": "ROZANA UPDATES",
+    "tagline": "Get Update, Before the date!"
+  },
+  "nav6": {
+    "national": "National",
+    "international": "International",
+    "tech": "Tech",
+    "sports": "Sports",
+    "services": "Services",
+    "tools": "Tools"
+  },
+  "services": {
+    "menu": "Services",
+    "title": "Digital Citizen Services & Document Tools",
+    "subtitle": "Fast, private, browser-based tools for government job forms, exam uploads, and daily documents — no login required.",
+    "imageResizer": "Image Resizer",
+    "imageResizerDesc": "Resize photos & signatures to exact pixel dimensions and target KB size.",
+    "pdfGenerator": "PDF Generator",
+    "pdfGeneratorDesc": "Convert multiple images or formatted text into a clean multi-page PDF.",
+    "pdfResizer": "PDF Resizer",
+    "pdfResizerDesc": "Compress large PDFs to smaller file sizes for portal & exam uploads.",
+    "openTool": "Open Tool"
   },
   "nav": {
     "edition": "All India Edition • New Delhi • Patna • Mumbai • Bengaluru",

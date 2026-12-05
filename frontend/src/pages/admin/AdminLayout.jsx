@@ -12,6 +12,7 @@ import {
   X,
   Sun,
   Moon,
+  Briefcase,
 } from 'lucide-react';
 import BrandLogo from '../../components/BrandLogo';
 import { useAuth } from '../../context/AuthContext';
@@ -23,6 +24,7 @@ const ADMIN_NAV = [
   { label: 'All News & Schedule', to: '/admin/articles', icon: FileText, end: true },
   { label: 'Comment Moderation', to: '/admin/comments', icon: MessageSquare },
   { label: 'Categories & Subscribers', to: '/admin/categories', icon: FolderKanban },
+  { label: 'Services & Requests', to: '/admin/services', icon: Briefcase },
 ];
 
 export default function AdminLayout() {
@@ -124,7 +126,7 @@ export default function AdminLayout() {
               {sidebarOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
             <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              Rozana Update CMS
+              ROZANA UPDATES CMS
             </span>
           </div>
 

@@ -1,7 +1,27 @@
 {
   "brand": {
-    "name": "روزانہ اپڈیٹ",
-    "tagline": "ہر دن کی خبر، سب سے پہلے۔"
+    "name": "ROZANA UPDATES",
+    "tagline": "Get Update, Before the date!"
+  },
+  "nav6": {
+    "national": "قومی",
+    "international": "بین الاقوامی",
+    "tech": "ٹیک",
+    "sports": "کھیل",
+    "services": "سروسز",
+    "tools": "ٹولز"
+  },
+  "services": {
+    "menu": "سروسز",
+    "title": "ڈیجیٹل سروسز اور دستاویز ٹولز",
+    "subtitle": "سرکاری فارم اور امتحانی اپ لوڈز کے لیے تیز اور محفوظ براؤزر ٹولز — لاگ ان کی ضرورت نہیں۔",
+    "imageResizer": "امیج ری سائزر",
+    "imageResizerDesc": "تصاویر اور دستخط کو مطلوبہ پکسلز اور KB سائز میں تبدیل کریں۔",
+    "pdfGenerator": "PDF جنریٹر",
+    "pdfGeneratorDesc": "متعدد تصاویر یا متن کو صاف PDF میں تبدیل کریں۔",
+    "pdfResizer": "PDF ری سائزر",
+    "pdfResizerDesc": "اپ لوڈ کے لیے بڑی PDF فائلوں کا سائز کم کریں۔",
+    "openTool": "ٹول کھولیں"
   },
   "nav": {
     "edition": "آل انڈیا ایڈیشن • نئی دہلی • پٹنہ • ممبئی • بنگلورو",

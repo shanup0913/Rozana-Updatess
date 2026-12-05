@@ -3,23 +3,6 @@ import { useTranslation } from 'react-i18next';
 import BrandLogo from './BrandLogo';
 import { ShieldCheck, Globe2, Rss } from 'lucide-react';
 
-const FOOTER_CATEGORY_SLUGS = [
-  'india',
-  'breaking-news',
-  'politics',
-  'world',
-  'bihar',
-  'business',
-  'technology-ai',
-  'education',
-  'government-jobs',
-  'sports',
-  'entertainment',
-  'health',
-  'science',
-  'lifestyle',
-];
-
 export default function Footer() {
   const { t } = useTranslation();
   const year = new Date().getFullYear();
@@ -51,52 +34,71 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="md:col-span-5">
+          <div className="md:col-span-4">
             <h4 className="text-xs font-bold uppercase tracking-widest text-white mb-4">
-              {t('footer.desks')}
+              News Sections &amp; Creative Services
             </h4>
-            <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-2.5 gap-x-4 text-sm">
-              {FOOTER_CATEGORY_SLUGS.map((slug) => (
-                <Link
-                  key={slug}
-                  to={`/category/${slug}`}
-                  className="text-slate-400 hover:text-white transition-colors"
-                >
-                  {t(`categories.${slug}`)}
-                </Link>
-              ))}
+            <div className="grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm">
+              <Link to="/national" className="text-slate-400 hover:text-white">
+                {t('nav6.national', { defaultValue: 'National' })}
+              </Link>
+              <Link to="/international" className="text-slate-400 hover:text-white">
+                {t('nav6.international', { defaultValue: 'International' })}
+              </Link>
+              <Link to="/tech" className="text-slate-400 hover:text-white">
+                {t('nav6.tech', { defaultValue: 'Tech' })}
+              </Link>
+              <Link to="/sports" className="text-slate-400 hover:text-white">
+                {t('nav6.sports', { defaultValue: 'Sports' })}
+              </Link>
+              <Link to="/services/graphic-design" className="text-slate-400 hover:text-white">
+                Graphic Design
+              </Link>
+              <Link to="/services/script-writing" className="text-slate-400 hover:text-white">
+                Script Writing
+              </Link>
+              <Link to="/services/proper-use-of-ai-tools" className="text-slate-400 hover:text-white">
+                Proper Use of AI Tools
+              </Link>
+              <Link to="/services/video-editing" className="text-slate-400 hover:text-white">
+                Video Editing
+              </Link>
             </div>
           </div>
 
-          <div className="md:col-span-3 space-y-3">
+          <div className="md:col-span-4 space-y-3">
             <h4 className="text-xs font-bold uppercase tracking-widest text-white mb-4">
-              {t('footer.portalLinks')}
+              Digital Tools &amp; Portal
             </h4>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <Link to="/search" className="text-slate-400 hover:text-white transition-colors">
-                  {t('footer.searchArchive')}
-                </Link>
-              </li>
-              <li>
-                <Link to="/live-wire" className="text-slate-400 hover:text-white transition-colors">
-                  {t('footer.liveWire')}
-                </Link>
-              </li>
-              <li>
-                <Link to="/saved" className="text-slate-400 hover:text-white transition-colors">
-                  {t('footer.savedStories')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/admin/login"
-                  className="inline-flex items-center gap-1.5 font-semibold text-red-400 hover:text-red-300 transition-colors"
-                >
-                  {t('footer.adminPortal')} →
-                </Link>
-              </li>
-            </ul>
+            <div className="grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm">
+              <Link to="/tools/ai-prompt-generator" className="text-slate-400 hover:text-white">
+                AI Prompt Generator
+              </Link>
+              <Link to="/tools/word-counter" className="text-slate-400 hover:text-white">
+                Word Counter
+              </Link>
+              <Link to="/tools/character-counter" className="text-slate-400 hover:text-white">
+                Character Counter
+              </Link>
+              <Link to="/tools/image-resizer" className="text-slate-400 hover:text-white">
+                {t('services.imageResizer')}
+              </Link>
+              <Link to="/tools/pdf-generator" className="text-slate-400 hover:text-white">
+                {t('services.pdfGenerator')}
+              </Link>
+              <Link to="/tools/pdf-resizer" className="text-slate-400 hover:text-white">
+                {t('services.pdfResizer')}
+              </Link>
+              <Link to="/saved" className="text-slate-400 hover:text-white">
+                {t('footer.savedStories')}
+              </Link>
+              <Link
+                to="/admin/login"
+                className="font-semibold text-red-400 hover:text-red-300"
+              >
+                {t('footer.adminPortal')} →
+              </Link>
+            </div>
           </div>
         </div>
 

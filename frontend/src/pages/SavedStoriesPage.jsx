@@ -30,7 +30,7 @@ export default function SavedStoriesPage() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden bg-white dark:bg-[#0B0F19]">
       <Helmet>
-        <title>{t('saved.title')} | Rozana Update</title>
+        <title>{t('saved.title')} | ROZANA UPDATES</title>
       </Helmet>
 
       <Navbar />

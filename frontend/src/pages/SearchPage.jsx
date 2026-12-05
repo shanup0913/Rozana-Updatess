@@ -92,7 +92,7 @@ export default function SearchPage() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden bg-white dark:bg-[#0B0F19]">
       <Helmet>
-        <title>{t('search.title')} | Rozana Update</title>
+        <title>{t('search.title')} | ROZANA UPDATES</title>
       </Helmet>
 
       <Navbar />

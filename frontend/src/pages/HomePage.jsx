@@ -83,10 +83,10 @@ export default function HomePage() {
   return (
     <div className="min-h-screen flex flex-col overflow-x-hidden bg-white dark:bg-[#0B0F19]">
       <Helmet>
-        <title>Rozana Update — Har Din Ki Khabar, Sabse Pehle.</title>
+        <title>ROZANA UPDATES — Get Update, Before the date!</title>
         <meta
           name="description"
-          content="Rozana Update (rozanaupdate.com) is an open-access All India digital news portal delivering verified journalism in English, Hindi, Bengali, Urdu, Marathi, Tamil, and Telugu."
+          content="ROZANA UPDATES (rozanaupdate.com) — Get Update, Before the date! Open-access All India digital news portal in English, Hindi, Bengali, Urdu, Marathi, Tamil, and Telugu."
         />
         <link rel="canonical" href="https://rozanaupdate.com/" />
       </Helmet>

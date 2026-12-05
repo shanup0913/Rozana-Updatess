@@ -16,6 +16,8 @@ const userRoutes = require('./routes/userRoutes');
 const adminRoutes = require('./routes/adminRoutes');
 const integrationRoutes = require('./routes/integrationRoutes');
 const seoRoutes = require('./routes/seoRoutes');
+const servicesRoutes = require('./routes/servicesRoutes');
+const toolsRoutes = require('./routes/toolsRoutes');
 
 function createApp() {
   const app = express();
@@ -93,6 +95,8 @@ function createApp() {
   app.use('/api/categories', categoryRoutes);
   app.use('/api/user', userRoutes);
   app.use('/api/admin', adminRoutes);
+  app.use('/api/services', servicesRoutes);
+  app.use('/api/tools', toolsRoutes);
   app.use('/api', integrationRoutes);
 
   // Serve built frontend in production when dist exists

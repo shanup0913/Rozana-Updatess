@@ -34,6 +34,13 @@ const {
   translateAdminArticle,
   triggerScheduledPublish,
 } = require('../controllers/integrationsController');
+const {
+  listAdminServices,
+  updateAdminService,
+  listAdminServiceRequests,
+  updateAdminServiceRequest,
+  deleteAdminServiceRequest,
+} = require('../controllers/servicesController');
 const { protectAdmin, requireAdminRole } = require('../middleware/auth');
 const { authLimiter, aiLimiter } = require('../middleware/rateLimiters');
 const { uploadImage } = require('../middleware/upload');
@@ -83,5 +90,12 @@ router.post('/ai/translate-article', protectAdmin, aiLimiter, translateAdminArti
 
 // Manual / Admin Trigger for Scheduled Articles
 router.post('/scheduler/run', protectAdmin, triggerScheduledPublish);
+
+// Services Catalog & Client Requests Management
+router.get('/services', protectAdmin, listAdminServices);
+router.put('/services/:id', protectAdmin, updateAdminService);
+router.get('/service-requests', protectAdmin, listAdminServiceRequests);
+router.patch('/service-requests/:id', protectAdmin, updateAdminServiceRequest);
+router.delete('/service-requests/:id', protectAdmin, deleteAdminServiceRequest);
 
 module.exports = router;

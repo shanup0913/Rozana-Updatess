@@ -1,7 +1,27 @@
 {
   "brand": {
-    "name": "रोज़ाना अपडेट",
-    "tagline": "दररोजची बातमी, सर्वात आधी."
+    "name": "ROZANA UPDATES",
+    "tagline": "Get Update, Before the date!"
+  },
+  "nav6": {
+    "national": "राष्ट्रीय",
+    "international": "आंतरराष्ट्रीय",
+    "tech": "टेक",
+    "sports": "क्रीडा",
+    "services": "सेवा",
+    "tools": "साधने"
+  },
+  "services": {
+    "menu": "सेवा",
+    "title": "डिजिटल सेवा आणि दस्तऐवज साधने",
+    "subtitle": "सरकारी फॉर्म आणि परीक्षेसाठी जलद व सुरक्षित ब्राउझर साधने — लॉगिन आवश्यक नाही.",
+    "imageResizer": "इमेज रीसायझर",
+    "imageResizerDesc": "फोटो आणि स्वाक्षरी अचूक पिक्सेल आणि KB आकारात बदला.",
+    "pdfGenerator": "PDF जनरेटर",
+    "pdfGeneratorDesc": "अनेक प्रतिमा किंवा मजकुरापासून PDF तयार करा.",
+    "pdfResizer": "PDF रीसायझर",
+    "pdfResizerDesc": "पोर्टलवर अपलोड करण्यासाठी मोठ्या PDF फाइल्स लहान करा.",
+    "openTool": "साधन उघडा"
   },
   "nav": {
     "edition": "अखिल भारतीय आवृत्ती • नवी दिल्ली • पाटणा • मुंबई • बंगळूरु",
